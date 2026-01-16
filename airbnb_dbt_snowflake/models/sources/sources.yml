@@ -1,0 +1,8 @@
+sources:
+    - name: airbnb_source
+      database: airbnb
+      schema: airbnb_schema
+      tables:
+        - name: listings
+        - name: bookings
+        - name: hosts
