@@ -6,3 +6,15 @@ sources:
         - name: listings
         - name: bookings
         - name: hosts
+
+models:
+  - name: gold
+    columns:
+      - name: booking_id
+        data_tests:
+          - unique
+          - not_null
+      - name: listing_id
+        data_tests:
+          - not_null
+          - unique

@@ -1,0 +1,10 @@
+snapshots:
+  - name: dim_listings
+    relation: ref('listings')
+    config:
+      schema: gold
+      database: AIRBNB
+      strategy: timestamp
+      updated_at: LISTING_CREATED_AT
+      unique_key: listing_id
+      dbt_valid_to_current: "to_date('9999-12-31 23:59:59')"
